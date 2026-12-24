@@ -133,7 +133,7 @@
 ---
 
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=MostafizurSawon&label=Profile%20Views&color=10B981&icon=5&pretty=true" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=MostafizurSawon&label=PROFILE%20VIEWS&color=10B981&style=for-the-badge" alt="Profile Views" />
   <br/><br/>
   <sub>Engineered with precision • <a href="https://treevek.com">treevek.com</a></sub>
 </div>
